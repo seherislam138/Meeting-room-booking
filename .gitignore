@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Local database files (created automatically by the app)
+meeting_rooms.sqlite
+*.sqlite
+*.sqlite-journal
+
+# Local environment and logs
+.env
+.env.*
+!.env.example
+*.log
+npm-debug.log*
+
+# Operating-system files
+.DS_Store
+Thumbs.db
